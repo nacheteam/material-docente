@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Si utilizas este material, por favor cítalo así."
+type: dataset
+title: "Material docente: Sistemas de Información (MUTDE), Historia de la Computación e IA en la Investigación Operativa"
+version: "2026-27"
+date-released: 2026-12-13
+authors:
+  - family-names: "Aguilera Martos"
+    given-names: "Ignacio"
+    orcid: "https://orcid.org/0000-0001-9620-5235"
+    affiliation: "Universidad de Granada, Departamento de Ciencias de la Computación e Inteligencia Artificial"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/nacheteam/material-docente"
+keywords:
+  - material docente
+  - sistemas de información
+  - OLAP
+  - historia de la computación
+  - computabilidad
+  - historia de la inteligencia artificial
+  - búsqueda heurística
+  - metaheurísticas
+  - algoritmos genéticos
